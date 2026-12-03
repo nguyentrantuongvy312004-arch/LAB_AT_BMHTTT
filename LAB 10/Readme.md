@@ -1,1 +1,2 @@
-Nguyễn Trần Tường Vy
+Nguyễn Trần Tường Vy_1150070051
+Bài LAB 10 thực hiện mô phỏng và phân tích kỹ thuật Remote DNS Cache Poisoning trong môi trường mạng ảo sử dụng VMware và pfSense. Nội dung tập trung vào cấu hình hệ thống DNS, phân tích lưu lượng mạng, đánh giá cơ chế đầu độc DNS Cache và tìm hiểu các biện pháp bảo vệ như DNSSEC, Source-port Randomization và Recursion ACL. Toàn bộ quá trình được thực hiện trong môi trường lab cô lập nhằm phục vụ mục đích học tập và nghiên cứu an toàn thông tin.
