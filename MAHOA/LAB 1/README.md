@@ -1,1 +1,2 @@
-
+11_TTMT_1150070051_Nguyễn Trần Tường Vy
+Đồ án xây dựng chương trình mã hóa và giải mã văn bản bằng các thuật toán mật mã cổ điển, bao gồm Caesar, Vigenère, Rail Fence, Playfair, hoán vị cột và Autokey. Chương trình cung cấp giao diện trực quan, cho phép người dùng nhập bản rõ, thiết lập khóa, lựa chọn thuật toán và thực hiện mã hóa hoặc giải mã. Bên cạnh đó, chương trình còn hỗ trợ kiểm tra dữ liệu đầu vào và xử lý ngoại lệ nhằm đảm bảo ứng dụng hoạt động ổn định. Thông qua bài thực hành, người học có thể hiểu rõ nguyên lý hoạt động, cách sử dụng khóa và sự khác biệt giữa các phương pháp mã hóa, từ đó củng cố kiến thức nền tảng về mật mã học và an toàn thông tin.
